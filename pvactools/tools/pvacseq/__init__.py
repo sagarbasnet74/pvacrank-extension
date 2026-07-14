@@ -10,6 +10,7 @@ __all__ = [
     'top_score_filter',
     'mark_genes_of_interest',
     'add_ml_predictions',
+    'add_pvacrank',
     'net_chop',
     'netmhc_stab',
     'calculate_reference_proteome_similarity',

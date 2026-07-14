@@ -114,6 +114,13 @@ def define_parser():
         )
     add_ml_predictions_parser.set_defaults(func=add_ml_predictions)
 
+    add_pvacrank_parser = subparsers.add_parser(
+        "add_pvacrank",
+        help="Add PRIME-based immunogenicity scores and composite ranking to pVACseq output.",
+        add_help=False,
+    )
+    add_pvacrank_parser.set_defaults(func=add_pvacrank)
+
     update_tiers_parser = subparsers.add_parser(
         "update_tiers",
         help="Update tiers in an aggregated report in order to, for example, use different thresholds or account for problematic position or reference match information if run after initial pipeline run.",
